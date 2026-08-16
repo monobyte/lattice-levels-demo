@@ -1,0 +1,10 @@
+{
+  "name": "lattice",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A small grid puzzle game. Every level must be solvable and land inside the difficulty band.",
+  "scripts": {
+    "check": "node src/check.js"
+  }
+}
